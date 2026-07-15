@@ -19,6 +19,7 @@ const MENU = {
       { name: "Latte", price: "8 ₾" },
       { name: "Cappuccino", price: "7 ₾" },
       { name: "Espresso", price: "6 ₾" },
+      { name: "Double Espresso", price: "9 ₾" },
       { name: "Americano", price: "6 ₾" },
       { name: "Cold Americano", price: "10 ₾" },
       { name: "Cold Latte", price: "13 ₾" },

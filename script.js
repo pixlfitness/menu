@@ -22,7 +22,6 @@ if (menuRoot && typeof MENU !== "undefined") {
     section.className = "category fade";
     section.innerHTML = `
       <div class="category-body">
-        <span class="category-number">${cat.number}</span>
         <h2>${cat.title}</h2>
         <p class="category-tagline">${cat.tagline}</p>
         <div class="category-image">
